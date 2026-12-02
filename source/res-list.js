@@ -11,9 +11,9 @@ const RES_CORE_DEB13 = [
 ]
 
 const RES_NODE = [
-  // update at 2026/11/20, check: https://nodejs.org/download/release/latest-v24.x/SHASUMS256.txt
-  [ 'https://nodejs.org/download/release/latest-v24.x/node-v24.22.3-linux-x64.tar.gz  '.trim(), '061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2', 'node-@@@-amd64.tar.gz' ], // NOTE: fix filename
-  [ 'https://nodejs.org/download/release/latest-v24.x/node-v24.22.3-linux-arm64.tar.gz'.trim(), '261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8', 'node-@@@-arm64.tar.gz' ], // NOTE: fix filename
+  // update at 2026/12/02, check: https://nodejs.org/download/release/latest-v24.x/SHASUMS256.txt
+  [ 'https://nodejs.org/download/release/latest-v24.x/node-v24.23.0-linux-x64.tar.gz  '.trim(), '87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a', 'node-@@@-amd64.tar.gz' ], // NOTE: fix filename
+  [ 'https://nodejs.org/download/release/latest-v24.x/node-v24.23.0-linux-arm64.tar.gz'.trim(), 'bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd', 'node-@@@-arm64.tar.gz' ], // NOTE: fix filename
   // update at 2026/11/20, check: `{ npm view npm@next-11; npm view @dr-js/core@latest; npm view @dr-js/dev@latest; } | grep -e tarball -e integrity`
   [ 'https://registry.npmjs.org/npm/-/npm-11.21.3.tgz         '.trim(), '5Cf+jE+XctbhH/zjOOqXC+ity7eec/Tkk4Ql38tf6w+1htp2wYPHmE4c1R1Es3DY227Ac14+SLrlYJwkBicbTg==:sha512:base64' ],
   [ 'https://registry.npmjs.org/@dr-js/core/-/core-0.5.17.tgz '.trim(), 'xHPK1TEXbvTKyH1UafKZFWqSqZZaYEtTLZ6hVEvYasmm3sFSUPA0rbw/r1DPGRJ7QlLkdzCewS4t11C1B9l0DA==:sha512:base64', 'dr-js-@@@.tgz' ], // NOTE: fix filename
@@ -31,32 +31,32 @@ const RES_GO = [
   [ 'https://go.dev/dl/go1.27.4.linux-amd64.tar.gz', '7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840' ],
   [ 'https://go.dev/dl/go1.27.4.linux-arm64.tar.gz', '3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92' ],
 ]
-// update at 2026/11/20, check: ".github/check-layer-package-latest.js"
+// update at 2026/12/02, check: ".github/check-layer-package-latest.js"
 const RES_F_BIT_DEB13 = [
-  [ 'https://packages.fluentbit.io/debian/trixie/pool/main/f/fluent-bit/fluent-bit_5.2.0_amd64.deb', '7e41079b9ded60d5714057b54e608c89046b4764b72a3e7c1d760c6929cf4b2f' ], // <amd64> fluent-bit
-  [ 'https://packages.fluentbit.io/debian/trixie/pool/main/f/fluent-bit/fluent-bit_5.2.0_arm64.deb', '96de921a56c9040dab00a52215d86cc33fbe423972e2477dedfd89d0ae18ba10' ], // <arm64> fluent-bit
+  [ 'https://packages.fluentbit.io/debian/trixie/pool/main/f/fluent-bit/fluent-bit_5.2.1_amd64.deb', 'e2ff136deeb2f73fc1330c525309d162d5a4903d3fde5da3b21cc417bda928b3' ], // <amd64> fluent-bit
+  [ 'https://packages.fluentbit.io/debian/trixie/pool/main/f/fluent-bit/fluent-bit_5.2.1_arm64.deb', '705195315576f7ec1e3e10a2e64e88bf9031d3939f95a20430f110d8b146c8d7' ], // <arm64> fluent-bit
 ]
 // update at 2026/11/20, from: https://www.ruby-lang.org/en/downloads/releases/
 const RES_RUBY3 = [ [ 'https://cache.ruby-lang.org/pub/ruby/3.4/ruby-3.4.13.tar.gz', 'd0d3bf3dd8c224a3c3b7ecd816a0f1b2cbcf4f87b5afcbdbe91d3fef177f351a' ] ]
 
-// update at 2026/11/24, for `puppeteer-core`, check browser version mapping at: https://github.com/puppeteer/puppeteer/blob/main/versions.json
-const PPTR_VER = '25.18.0' // [ "v25.18.0", { "chrome": "157.0.8103.78", "firefox": "stable_160.0" } ] 
+// update at 2026/12/02, for `puppeteer-core`, check browser version mapping at: https://github.com/puppeteer/puppeteer/blob/main/versions.json
+const PPTR_VER = '25.19.0' // [ "v25.19.0", { "chrome": "158.0.8127.88", "firefox": "stable_161.0" } ] 
 const RES_CHROME_HLSH = [ // `chrome-headless-shell` is smaller, faster, and need much less lib than `chromium`, check https://developer.chrome.com/blog/chrome-headless-shell
-  [ 'https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.88/linux64/chrome-headless-shell-linux64.zip', 'H3PoWE72ADi565OU5pDvNQ==:md5:base64', 'chrome-hlsh-amd64.zip' ], // <amd64> chrome-headless-shell
-  [ 'https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.88/linux-arm64/chrome-headless-shell-linux-arm64.zip', 'S1nQSGtiFMNSnU01oZM4Wg==:md5:base64', 'chrome-hlsh-arm64.zip' ], // <arm64> chrome-headless-shell
+  [ 'https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.91/linux64/chrome-headless-shell-linux64.zip', 'syYNKxGcWUqTDDr6W4TUKg==:md5:base64', 'chrome-hlsh-amd64.zip' ], // <amd64> chrome-headless-shell
+  [ 'https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.91/linux-arm64/chrome-headless-shell-linux-arm64.zip', 'HW+AD5VAW8oGQm+/Wqe/eg==:md5:base64', 'chrome-hlsh-arm64.zip' ], // <arm64> chrome-headless-shell
 ]
-// update at 2026/11/20, use official deb from mozilla
+// update at 2026/12/02, use official deb from mozilla
 const RES_FIREFOX = [
-  [ 'https://packages.mozilla.org/apt/pool/mozilla/firefox_160.0~build1_amd64_3cb999f6d19c84ab5cde987ef431ecb8.deb', 'aab3c9795fa34d07bf1d675cdb326b1c2c16634ac41ed5c5dde171a6625fc580' ], // <amd64> firefox
-  [ 'https://packages.mozilla.org/apt/pool/mozilla/firefox_160.0~build1_arm64_54941e6f566d404ddf8ec8ad6f4469a3.deb', 'd56aac0662a4ec87b5aab1734d9fbd1c24a566ee5153c12199def1563ab7d9b4' ], // <arm64> firefox
+  [ 'https://packages.mozilla.org/apt/pool/mozilla/firefox_161.0~build1_amd64_7ef3fee268fa096049124cc2b16a8b22.deb', 'fd8c4b9ceca8d15e9cf5c5f51ad8f101af60a44cfc5ca55eb13f63f1b4051bb5' ], // <amd64> firefox
+  [ 'https://packages.mozilla.org/apt/pool/mozilla/firefox_161.0~build1_arm64_63d2d688f8323ec758e78a4e631c6f2a.deb', '65cd01836ec98fe68971be2388787c9028a55b0b921f4321c7b0dce46eba6089' ], // <arm64> firefox
 ]
 
-// update at 2026/11/24, use official deb from ubuntu
+// update at 2026/12/02, use official deb from ubuntu
 const RES_MYSQL80 = [
   [ 'https://archive.ubuntu.com/ubuntu/pool/main/m/mysql-8.0/mysql-client-core-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb', '2169302de2db7d832bad5428d34492af558b806b8d91ffbc4536da62ab714743' ], // <amd64> mysql-client-core-8.0
   [ 'https://ports.ubuntu.com//////////pool/main/m/mysql-8.0/mysql-client-core-8.0_8.0.46-0ubuntu0.24.04.5_arm64.deb', '7aebefd45870f237a59a2397523194331ce46033a1d0ffd1ab87752f9518b074' ], // <arm64> mysql-client-core-8.0
-  [ 'https://archive.ubuntu.com/ubuntu/pool/main/i/icu/libicu74_74.2-1ubuntu3.1_amd64.deb', 'c9a70989678660eed9a1e904c74fa043da8bec8e2036856fc16e31ced79b04f8' ], // <amd64> libicu74
-  [ 'https://ports.ubuntu.com//////////pool/main/i/icu/libicu74_74.2-1ubuntu3.1_arm64.deb', '48f93acf50dcf237a8d58ce366730a28438ce52d3f06d7a2a88b51261dd791f7' ], // <arm64> libicu74
+  [ 'https://archive.ubuntu.com/ubuntu/pool/main/i/icu/libicu74_74.2-1ubuntu3.2_amd64.deb', '1a4465788cd7b4dc9ebb48d1111794c00d3404c3a25c4b899c909258f95e1f8b' ], // <amd64> libicu74
+  [ 'https://ports.ubuntu.com//////////pool/main/i/icu/libicu74_74.2-1ubuntu3.2_arm64.deb', '835c7dc6f64e7b5d9d3c81bb62a579ca24bca92fed26b1debb98128cc4fd416e' ], // <arm64> libicu74
   [ 'https://archive.ubuntu.com/ubuntu/pool/main/m/mysql-8.0/mysql-server-core-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb', 'dcdaa64514e05f6c1f4e19767d094392c37495f2917d7c3384f21fd90ff7e8dd' ], // <amd64> mysql-server-core-8.0
   [ 'https://ports.ubuntu.com//////////pool/main/m/mysql-8.0/mysql-server-core-8.0_8.0.46-0ubuntu0.24.04.5_arm64.deb', 'f48dfa7716bec3be6335d52bad8e05309ad774eebe0299c2d2ec5d369379b744' ], // <arm64> mysql-server-core-8.0
 ]
@@ -73,7 +73,7 @@ const RES_PGSQL18 = [
   [ 'https://ftp.postgresql.org/pub/repos/apt/pool/main/p/postgresql-18/postgresql-18_18.7-1.pgdg13+5_arm64.deb', '79d0ac26c6fdf39e1bb16d746109e8a94e78e09f4b8039beec596e27ab41652b' ], // <arm64> postgresql-18
 ]
 
-// update at 2026/11/20, from: https://hub.docker.com/r/valkey/valkey/tags?name=9.1.4
+// update at 2026/11/20, from: https://hub.docker.com/r/valkey/valkey/tags?name=9.1
 const IMG_VALKEY9 = 'valkey/valkey:9.1.4-trixie'
 
 module.exports = {
